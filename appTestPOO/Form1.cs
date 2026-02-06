@@ -26,12 +26,11 @@ namespace appTestPOO
                     txtNombre.Text,
                     txtTelefono.Text,
                     txtEmail.Text,
-                    dtpFechaNacimiento.Value,
-                    direccion
+                    dtpFechaNacimiento.Value
                 );
 
                 txtResultado.Text = "Contacto creado exitosamente.\r\n";
-                txtResultado.Text += $"Edad calculada: {contacto.Age} años";
+                txtResultado.Text += $"Edad calculada: {contacto.Edad} años";
                 MessageBox.Show("Contacto creado exitosamente", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             catch (Exception ex)
@@ -52,7 +51,7 @@ namespace appTestPOO
             txtResultado.Text = "=== INFORMACIÓN DEL CONTACTO ===\r\n\r\n";
             txtResultado.Text += contacto.ToString() + "\r\n";
             txtResultado.Text += $"Fecha de Nacimiento: {contacto.FechaNacimiento.ToShortDateString()}\r\n";
-            txtResultado.Text += $"Edad: {contacto.Age} años\r\n";
+            txtResultado.Text += $"Edad: {contacto.Edad} años\r\n";
         }
 
         private void btnLimpiar_Click(object sender, EventArgs e)
